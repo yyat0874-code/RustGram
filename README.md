@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner.png" />
   <img src="banner.png" alt="RustGram — Telegram-клиент на Rust" width="100%" />
 </picture>
 
