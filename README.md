@@ -1,10 +1,12 @@
 <div align="center">
 
-# 🦀 RustGram
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner.svg" />
+  <img src="assets/banner.svg" alt="RustGram — Telegram-клиент на Rust" width="100%" />
+</picture>
 
-### ⚡ Telegram-клиент, который обязан быть быстрым
-
-**Rust · открытый код · ноль лишних слоёв**
+<br />
 
 ![STATUS](https://img.shields.io/badge/STATUS-PRE--ALPHA-FF7A45?style=for-the-badge)
 ![RUST](https://img.shields.io/badge/LANGUAGE-RUST-CE422B?style=for-the-badge&logo=rust&logoColor=white)
