@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/banner.svg" />
-  <img src="assets/banner.svg" alt="RustGram — Telegram-клиент на Rust" width="100%" />
+  <img src="banner.svg" alt="RustGram — Telegram-клиент на Rust" width="100%" />
 </picture>
 
 <br />
