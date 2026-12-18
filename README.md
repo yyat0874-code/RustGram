@@ -12,7 +12,7 @@
 ![RUST](https://img.shields.io/badge/LANGUAGE-RUST-CE422B?style=for-the-badge&logo=rust&logoColor=white)
 ![OPEN SOURCE](https://img.shields.io/badge/CODE-OPEN%20SOURCE-2EA043?style=for-the-badge&logo=github&logoColor=white)
 ![TARGETS](https://img.shields.io/badge/TARGETS-WINDOWS%20%7C%20MACOS%20%7C%20LINUX-2F81F7?style=for-the-badge&logo=github&logoColor=white)
-![TELEGRAM] (t.me/rRustGram)
+[![Telegram](https://img.shields.io/badge/Telegram-@rRustGram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rRustGram)
 
 ### ⚡ Сообщение не должно ждать. И вы — тоже.
 
