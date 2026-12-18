@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">RustGram — Telegram-клиент на Rust</title>
+  <desc id="desc">Тёмный баннер RustGram: почти чёрная подложка, оранжевая панель с бумажным самолётиком и надпись RustGram.</desc>
+
+  <!-- Фон -->
+  <rect width="1280" height="360" fill="#171411"/>
+
+  <!-- Оранжевая панель справа -->
+  <rect x="964" width="316" height="360" fill="#D6471D"/>
+
+  <!-- Верхняя метка -->
+  <rect x="64" y="44" width="11" height="15" fill="#FF6B3D"/>
+  <text x="89" y="58" fill="#B7ADA0" font-family="ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace" font-size="14" font-weight="700" letter-spacing="1.8">OPEN-SOURCE TELEGRAM CLIENT</text>
+  <text x="1238" y="58" text-anchor="end" fill="#1F1712" font-family="ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="1.6">PRE-ALPHA / DAY 0</text>
+
+  <!-- Название -->
+  <text x="60" y="214" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="146" font-weight="900" letter-spacing="-3.5"><tspan fill="#FF6B3D">Rust</tspan><tspan fill="#F3EEE5">Gram</tspan></text>
+
+  <!-- Подзаголовок -->
+  <text x="65" y="267" fill="#E9E2D8" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="500">Telegram-клиент, который обязан быть быстрым<tspan fill="#FF6B3D">.</tspan></text>
+
+  <!-- Линия и принципы -->
+  <path d="M64 293H900" fill="none" stroke="#F3EEE5" stroke-opacity="0.2" stroke-width="1.5"/>
+  <text x="64" y="322" font-family="ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace" font-size="13" font-weight="700" letter-spacing="1.4"><tspan fill="#FF7A50">01</tspan><tspan dx="12" fill="#B7ADA0">СКОРОСТЬ</tspan><tspan dx="56" fill="#FF7A50">02</tspan><tspan dx="12" fill="#B7ADA0">ЛЁГКОСТЬ</tspan><tspan dx="56" fill="#FF7A50">03</tspan><tspan dx="12" fill="#B7ADA0">ПРОЗРАЧНОСТЬ</tspan></text>
+
+  <!-- Бумажный самолётик: плоские формы, без свечения и градиентов -->
+  <g transform="translate(266 23) scale(0.86)">
+    <path d="M1129 86 L862 171 L983 208 Z" fill="#FFF8EC"/>
+    <path d="M1129 86 L983 208 L1027 287 L1067 221 Z" fill="#1C1714"/>
+    <path d="M983 208 L1027 287 L1045 223 Z" fill="#38281F"/>
+  </g>
+</svg>
